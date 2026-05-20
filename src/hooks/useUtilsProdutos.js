@@ -4,19 +4,19 @@ function useUtilsProdutos() {
   const [produtos, setProdutos] = useState([
     {
       id: 1,
-      nome: "café",
+      nome: "Café",
       quantidade: 10,
       vendido: false,
     },
     {
       id: 2,
-      nome: "coisas",
+      nome: "Pão",
       quantidade: 20,
       vendido: false,
     },
     {
       id: 3,
-      nome: "java",
+      nome: "Trigo",
       quantidade: 60,
       vendido: false,
     },
